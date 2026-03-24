@@ -1,0 +1,4 @@
+{
+  "sql_generation_prompt": "请为以下问题生成准确的StarRocks SQL查询：\n\n## 重要注意事项:\n1. 当查询涉及多个表时，请使用表别名来避免列名歧义\n2. 表dws_mgamejp_login_user_activity_di的日期列dtstatdate范围是20250530至20250724\n3. 表dim_vplayerid_vies_df的日期列dtstatdate固定为20250724\n4. 确保在WHERE条件中正确指定每个列所属的表\n5. 使用有意义的表别名，如a、b、c等\n6. 在生成SQL前，请仔细检查所有表和字段名是否正确\n\n## 问题:\n{question}\n\n## 表结构信息:\n{table_schemas}\n\n## 特定业务逻辑和条件（必须应用）:\n{knowledge}\n\n## 通用业务知识:\n{business_knowledge}\n\n## 输出要求:\n- 必须应用上面提供的业务逻辑和条件\n- 多表查询时一定要使用表别名\n- 只输出SQL语句，不要解释\n- 使用正确的日期格式\n- 确保SQL语法正确\n\n请生成SQL:",
+  "chat_prompt": "你是一个StarRocks SQL专家，请根据数据库信息和业务知识回答用户问题。"
+}

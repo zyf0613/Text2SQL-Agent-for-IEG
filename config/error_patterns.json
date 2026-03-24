@@ -1,0 +1,20 @@
+{
+  "error_patterns": {
+    "ambiguous_column": {
+      "pattern": "Column.*ambiguous",
+      "solution": "当查询涉及多个表时，请使用表别名来避免列名歧义。确保在WHERE条件中正确指定每个列所属的表。"
+    },
+    "unknown_column": {
+      "pattern": "Column.*cannot be resolved",
+      "solution": "请检查字段名是否正确，确保使用的字段存在于对应的表中。使用表别名明确指定字段来源。"
+    },
+    "unknown_table": {
+      "pattern": "Table.*doesn't exist",
+      "solution": "请检查表名是否正确，确保使用的表存在于数据库中。"
+    },
+    "syntax_error": {
+      "pattern": "You have an error in your SQL syntax",
+      "solution": "请检查SQL语法是否正确，特别是引号、括号和关键字的用法。"
+    }
+  }
+}
